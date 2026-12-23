@@ -50,5 +50,5 @@ python3 scripts/hc.py crack --hashes tests/data/mask-hashes.txt --mask '?d?d' --
 个人路径、节点名或恢复结果。
 
 本地验证：Windows Python 3.12、13 项离线 Python 行为测试、输入预检、Bash 包装器、
-模拟远端执行均通过。CI 另声明 Ubuntu Python 3.8/3.12 和 Windows Python 3.12，
+模拟远端执行均通过。CI 另声明 Ubuntu Python 3.12 和 Windows Python 3.12，
 CI 结果需单独查看，不能以本地通过替代。

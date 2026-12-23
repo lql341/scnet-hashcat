@@ -57,5 +57,5 @@ are included in this report.
 
 Local validation: Python 3.12 on Windows, 13 offline Python behavior tests,
 input-precheck tests, Bash-wrapper tests and mocked remote execution tests.
-CI additionally declares Ubuntu Python 3.8/3.12 and Windows Python 3.12; its
+CI additionally declares Ubuntu Python 3.12 and Windows Python 3.12; its
 outcome must be checked independently from these local results.
