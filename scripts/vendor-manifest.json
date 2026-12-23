@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/lql341/scnet-hpc",
-  "commit": "0111b222087fbfe2196ca8f205aa35357e542ec8",
+  "commit": "a2e6b79ccab37577b0a722eed2f38ec363f9a5ab",
   "license": "MIT",
   "files": {
     "scripts/scnet_credentials.py": {
