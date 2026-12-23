@@ -125,5 +125,5 @@ SCNet cluster environment validation and its limits are recorded in
 [the test report](references/validation.md). Architecture and pinned vendored
 sources are described in [architecture](references/architecture.md).
 
-MIT. The OpenAPI adapter and shared credential/version helpers derive from
-[lql341/scnet-hpc](https://github.com/lql341/scnet-hpc), also MIT.
+MITNC-1.0. The OpenAPI adapter and shared credential/version helpers derive from
+[lql341/scnet-hpc](https://github.com/lql341/scnet-hpc), also MITNC-1.0.

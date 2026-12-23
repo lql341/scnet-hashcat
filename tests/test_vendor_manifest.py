@@ -13,7 +13,7 @@ class VendorManifestTests(unittest.TestCase):
         data = json.loads(MANIFEST.read_text(encoding="utf-8"))
         self.assertEqual(data["repository"], "https://github.com/lql341/scnet-hpc")
         self.assertRegex(data["commit"], r"^[0-9a-f]{40}$")
-        self.assertEqual(data["license"], "MIT")
+        self.assertEqual(data["license"], "LicenseRef-MITNC-1.0")
         self.assertTrue(data["files"])
         self.assertTrue(data["derivatives"])
 

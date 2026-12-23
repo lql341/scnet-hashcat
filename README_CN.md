@@ -104,4 +104,4 @@ bash tests/test-remote.sh
 [超算互联网集群环境验证与限制](references/validation_CN.md)；
 [架构及固定版本来源](references/architecture_CN.md)。
 
-MIT 许可证。OpenAPI 适配层和共享凭证/版本辅助模块派生自 MIT 许可的 scnet-hpc。
+MITNC-1.0 许可证。OpenAPI 适配层和共享凭证/版本辅助模块派生自 MITNC-1.0 许可的 scnet-hpc。
